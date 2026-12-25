@@ -1,0 +1,67 @@
+:root {
+  /* Surfaces */
+  --bg: #f4f2ee;
+  --bg-2: #ebe8e3;
+  --paper: #fbfaf8;
+  --dark: #0b0b0c;
+  --dark-2: #141416;
+  --night: #140c24;
+  --void: #07060f;
+
+  /* Ink & borders */
+  --ink: #0e0d0c;
+  --ink-2: #2a2826;
+  --muted: #6e6a66;
+  --line: #0e0d0c17;
+  --line-2: #0e0d0c29;
+  --dark-line: #ffffff17;
+
+  /* Signature Ice / Fire gradient */
+  --fire: #ff4d12;
+  --fire-2: #ffb224;
+  --ice: #1e9bff;
+  --ice-2: #8be3ff;
+  --grad: linear-gradient(90deg, var(--ice) 0%, #8a7dff 48%, var(--fire) 100%);
+
+  /* Neo-brutalist portfolio palette */
+  --lime: #c8ff2e;
+  --blue: #3048ff;
+  --pink: #ff5cc8;
+  --yellow: #ffd23f;
+  --cyan: #38d6ff;
+  --violet: #8a5cff;
+
+  /* Typography */
+  --f-display: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+  --f-body: "Geist", system-ui, -apple-system, sans-serif;
+  --f-serif: "Instrument Serif", Georgia, serif;
+  --f-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Motion */
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --ease-io: cubic-bezier(.65, 0, .35, 1);
+
+  /* Layout & Neo-brutalist geometry */
+  --r: 22px;
+  --pad: clamp(16px, 4vw, 56px);
+  --max: 1440px;
+  --bw: 2.5px;
+  --b: var(--bw) solid var(--ink);
+  --sh: 6px 6px 0 var(--ink);
+  --sh-lg: 10px 10px 0 var(--ink);
+
+  /* Live interactive state */
+  --heat: 0;
+}
+
+@property --a {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@property --n {
+  syntax: "<integer>";
+  inherits: false;
+  initial-value: 0;
+}

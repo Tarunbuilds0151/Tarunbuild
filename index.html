@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#07060f" />
+  <meta name="author" content="Tarun Kumar" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <title>Tarun Kumar — Web &amp; Expo App Developer</title>
+  <meta name="description" content="Personal portfolio of Tarun Kumar — web development, Expo mobile apps, APK building, app publishing, and social media management. View projects and GitHub." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist+Mono:wght@400..700&family=Geist:wght@400..700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="/img/hero/duo_base.webp" fetchpriority="high" />
+  <script>
+    const pageRoot = document.documentElement;
+    pageRoot.classList.add('js');
+    try { if (sessionStorage.getItem('sl-v')) pageRoot.classList.add('warm'); } catch {}
+    setTimeout(() => {
+      if (!pageRoot.classList.contains('ready')) pageRoot.classList.remove('js');
+    }, 6000);
+  </script>
+</head>
+<body data-page="home" data-bot-hello="Hi! I'm Tarun's portfolio guide. Scroll on to explore my builds, skills &amp; GitHub — or tap me to jump ahead.">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Preloader Veil -->
+  <div class="veil" data-veil aria-hidden="true">
+    <div class="veil__bg"></div>
+    <div class="veil__core" data-veil-core>
+      <div class="veil__orbit">
+        <svg class="veil__ring" viewBox="0 0 200 200">
+          <circle class="vr-track" cx="100" cy="100" r="96" />
+          <circle class="vr-arc" cx="100" cy="100" r="96" pathLength="100" />
+        </svg>
+        <span class="veil__spin"><i></i></span>
+        <span class="veil__spin veil__spin--2"><i></i></span>
+        <span class="veil__iconw" data-veil-iconw>
+          <span class="veil__icon-badge" data-veil-icon>⚡</span>
+        </span>
+        <div class="veil__glyphs"><b>&lt;/&gt;</b><b>{ }</b><b>;</b><b>01</b><b>=&gt;</b><b>#</b></div>
+        <div class="veil__bot">
+          <svg viewBox="0 0 140 172">
+            <line x1="70" y1="24" x2="70" y2="10" stroke="#0e0d0c" stroke-width="4" stroke-linecap="round" />
+            <circle cx="70" cy="8" r="6.5" fill="#38d6ff" stroke="#0e0d0c" stroke-width="3.5" />
+            <rect x="10" y="46" width="14" height="26" rx="7" fill="#ff5cc8" stroke="#0e0d0c" stroke-width="3.5" />
+            <rect x="116" y="46" width="14" height="26" rx="7" fill="#ff5cc8" stroke="#0e0d0c" stroke-width="3.5" />
+            <rect x="20" y="22" width="100" height="72" rx="26" fill="#c8ff2e" stroke="#0e0d0c" stroke-width="4" />
+            <rect x="31" y="33" width="78" height="48" rx="16" fill="#0e0d0c" />
+            <g class="vb-eyes">
+              <rect x="45" y="48" width="15" height="18" rx="7.5" fill="#38d6ff" />
+              <rect x="80" y="48" width="15" height="18" rx="7.5" fill="#ff7a2e" />
+            </g>
+            <rect x="61" y="90" width="18" height="10" rx="3" fill="#0e0d0c" />
+            <rect x="42" y="98" width="56" height="42" rx="15" fill="#3048ff" stroke="#0e0d0c" stroke-width="4" />
+            <g class="vb-armL">
+              <path d="M44 110c-12 6-18 18-20 34" fill="none" stroke="#0e0d0c" stroke-width="4" stroke-linecap="round" />
+              <circle cx="22" cy="148" r="7.5" fill="#c8ff2e" stroke="#0e0d0c" stroke-width="3.5" />
+            </g>
+            <g class="vb-armR">
+              <path d="M96 110c12 6 18 18 20 34" fill="none" stroke="#0e0d0c" stroke-width="4" stroke-linecap="round" />
+              <circle cx="118" cy="148" r="7.5" fill="#c8ff2e" stroke="#0e0d0c" stroke-width="3.5" />
+            </g>
+            <rect x="26" y="114" width="88" height="48" rx="8" fill="#1d1d28" stroke="#0e0d0c" stroke-width="3.5" />
+            <circle class="vb-glow" cx="70" cy="138" r="9" fill="#c8ff2e" />
+            <path d="M12 162h116l-9 8H21z" fill="#2c2c3a" stroke="#0e0d0c" stroke-width="3.5" stroke-linejoin="round" />
+          </svg>
+        </div>
+      </div>
+      <p class="veil__label" data-veil-label>Tarun Kumar</p>
+      <p class="veil__sub"><i></i><span data-veil-sub>Loading portfolio</span><b data-veil-pct>0</b>%</p>
+      <ul class="veil__log" data-veil-log>
+        <li data-at="12">loading projects</li>
+        <li data-at="42">compiling motion</li>
+        <li data-at="78">starting guide</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__ring"><span class="cursor__label"></span></div>
+    <div class="cursor__dot"></div>
+  </div>
+
+  <!-- App Root rendered dynamically from src/data/siteData.js -->
+  <div id="app"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
